@@ -4,9 +4,15 @@ A repository to detect <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i
 
 ## Who and Why
 
-* Bioinformaticians and statisticians can use this toolset to assess and justify which candidate motifs reported by discovery tools like MEME are more likely to be true TF-binding motifs.
-* Provides a data pipeline that refines and statistically scores discovered group of candidate motifs. 
+* Bioinformaticians can use this toolset to further assess which candidate motifs reported by discovery tools like MEME are more likely to be true TF-binding motifs.
+* Provides a data pipeline that visualizes and statistically scores discovered groups of candidate motifs.
+* Sample visual:
+* 
 
 ## Quick Start Guide
 
-Inputs: .fas or .xml files, basically anything that can be converted into `Bio.motif` objects.
+**Starting Input:** .fas or .xml files, basically anything that can be converted into `Bio.motif` objects.
+
+**Key functions**
+* `detect_patterns`: orchestrates .fas or .xml import, processing into matrix, 
+
