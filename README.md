@@ -4,7 +4,7 @@ A repository to find <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i**
 
 ## Who and Why
 
-* **Bioinformaticians** can use this toolset to further assess which candidate motifs reported by discovery tools like MEME are more likely to be true transcriptor factor-binding motifs.
+* **Bioinformaticians** can use this toolset to further assess which candidate motifs reported by discovery tools like MEME are more likely to be true transcriptor factor-binding motifs, chiefly by evaluating presence of direct (e.g., GTTA...GTTA) and inverted repeat patterns (e.g., TAAC...GTTA).
 * Provides a data pipeline that visualizes and statistically scores discovered groups of candidate motifs.
 * Sample visual:
 
