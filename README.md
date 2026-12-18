@@ -15,7 +15,6 @@ A repository to detect <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i
 
 **Key function: `detect_patterns`**
 - Orchestrates .fas or .xml import, processing into matrix, scoring, and visualization of detected repeat patterns.
-- Key attributes for extraction:
-* pval, metrics, found inverted/direct repeat candidates, plots (histogram, matrix, bootstrapping)
+- Key attributes for extraction: pval, metrics, found inverted/direct repeat candidates, plots (histogram, matrix, bootstrapping)
 
         
