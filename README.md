@@ -2,20 +2,18 @@
 
 A repository to detect <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i**</ins>nverted <ins>**p**</ins>atterns with <ins>**py**</ins>thon.
 
-
-        
 ## Who and Why
 
-* Bioinformaticians can use this toolset to further assess which candidate motifs reported by discovery tools like MEME are more likely to be true TF-binding motifs.
+* **Bioinformaticians** can use this toolset to further assess which candidate motifs reported by discovery tools like MEME are more likely to be true TF-binding motifs.
 * Provides a data pipeline that visualizes and statistically scores discovered groups of candidate motifs.
 * Sample visual:
 
 <img src="https://github.com/eshin21/drippy/blob/main/CollecTF_Output_Reports/MinLength_Threshold_OUTPUT_REPORT/images/D5ALN0_Rhodobacter_capsulatus_SB_1003_direct_matrix.png" width="400">
 
-## Why can't I just throw Claude at it?
+## Why can't I just throw Claude/ChatGPT/Gemini at it?
 
-* Crucial benefit of `drippy` is the deterministic and explainable nature of the pipeline.
-* It's free of charge to use entirely locally and computationally cheap. 
+* The benefit of `drippy` is the deterministic and explainable nature of the pipeline. All the subcomponents of how the answer was found and why are easily accessible and explainable.
+* It's free of charge to use entirely locally, and it's computationally cheap. 
 
 
 ## Quick Start Guide
