@@ -1,6 +1,6 @@
 <img src="https://github.com/eshin21/drippy/blob/main/Presentations/drippy-logo-transparent.png" width="350">
 
-A repository to detect <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i**</ins>nverted <ins>**p**</ins>atterns with <ins>**py**</ins>thon.
+A repository to find <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i**</ins>nverted <ins>**p**</ins>atterns with <ins>**py**</ins>thon.
 
 ## Who and Why
 
