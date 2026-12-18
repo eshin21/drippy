@@ -963,18 +963,16 @@ if __name__ == "__main__":
     # input as .fas file or as .xml file
 
     res = detect_patterns(
-        import_filepath = f"CollecTF_FASTA/{family}/{species_fas_folder}", 
+        import_filepath = f"/Users/enoch/Documents/drippy/CollecTF_Output_Reports/CollecTF_FASTA/LexA", 
         export_filepath = f"OLD/{direction}_{species}_{keyname}",
         direction = direction,
-        metric = 'PIC-JSD',
-        threshold_percentile = 0, 
-        fallback=False,
-        plot_title = f"{species}_{keyname}", 
+        metric = 'PIC-JSD', # or PIC, JSD, Pearson
+        threshold_percentile = 30, 
+        fallback=False, # True for automatic decrement of bootstrap percentile threshold
+        plot_title = f"{species}_{keyname}", # base title for plots 
         bootstrap_iterations = 5000
-        )
 
-    pd.DataFrame(res.candidates)
-
+    ) 
 
     check_output(res, direction)
 
@@ -982,13 +980,13 @@ if __name__ == "__main__":
     res2 = detect_patterns(
         import_filepath = f"IMPORTS/simple_motif.fasta", 
         export_filepath = f"OLD/simple.xlsx",
-        direction = "direct",
-        metric = 'PIC-JSD',
-        threshold_percentile = 90, 
+        direction = "direct", # which type of pattern to detect (inverse or direct)
+        metric = 'PIC-JSD', # evaluation metric
+        threshold_percentile = 90, # bootstrap significance threshold 
         min_threshold_percentile=10,
-        min_length=2,
-        fallback=True,
-        plot_title = f"Simple Example", 
+        min_length=2, # length of motif candidate
+        fallback=True, # True for automatic decrement of bootstrap percentile threshold
+        plot_title = f"Simple Example", # base title for plots 
         bootstrap_iterations = 5000
         )
     
