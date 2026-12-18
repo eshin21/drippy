@@ -16,6 +16,8 @@ A repository to detect <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i
 
 ## Quick Start Guide
 
+All relevant core functions are located in `drippy.py`. All other scripts in this repository are for generating reports and collating results across multiple observations.
+
 **Starting Input:** .fas or .xml files, basically anything that can be converted into `Bio.motif` objects.
 
 **Key function 1: `detect_patterns`**
