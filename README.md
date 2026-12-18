@@ -12,6 +12,9 @@ A repository to detect <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i
 
 <img src="https://github.com/eshin21/drippy/blob/main/CollecTF_Output_Reports/MinLength_Threshold_OUTPUT_REPORT/images/D5ALN0_Rhodobacter_capsulatus_SB_1003_direct_matrix.png" width="400">
 
+## Comparison against LLM tools
+
+* Crucial benefit of `drippy` is the deterministic and explainable nature of the pipeline. 
 
 
 ## Quick Start Guide
