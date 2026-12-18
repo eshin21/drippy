@@ -12,7 +12,8 @@ A repository to find <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i**
 
 ## Why can't I just throw Claude/ChatGPT/Gemini at it?
 
-* The benefit of `drippy` is the deterministic and explainable nature of the pipeline. All the subcomponents of how the answer was found and why are easily accessible and explainable.
+* The benefit of `drippy` is the deterministic and explainable nature of the pipeline. All the subcomponents of how the answer was found are easily accessible and explainable, providing confidence that candidates were found objectively and consistently rather than a black-box system.
+* LLMs were observed to leverage outside contextual knowledge (i.e., searching species- or family-related data) to perform biased classifications.
 * It's free of charge to use entirely locally, and it's computationally cheap. 
 
 
