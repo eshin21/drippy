@@ -13,6 +13,9 @@ A repository to detect <ins>**d**</ins>irect <ins>**r**</ins>epeats and <ins>**i
 
 **Starting Input:** .fas or .xml files, basically anything that can be converted into `Bio.motif` objects.
 
-**Key functions**
-* `detect_patterns`: orchestrates .fas or .xml import, processing into matrix, 
+**Key function: `detect_patterns`**
+- Orchestrates .fas or .xml import, processing into matrix, scoring, and visualization of detected repeat patterns.
+- Key attributes for extraction:
+* pval, metrics, found inverted/direct repeat candidates, plots (histogram, matrix, bootstrapping)
 
+        
